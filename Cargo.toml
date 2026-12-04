@@ -75,6 +75,9 @@ documentation = "https://docs.rs/dravr-browser"
 keywords = ["headless-chrome", "browser", "automation", "cdp", "scraping"]
 categories = ["web-programming", "api-bindings"]
 readme = "README.md"
+# What crates.io gets: the library, its licences and docs. Without this the
+# package carried the build-config submodule, agent instructions and CI files.
+include = ["/src/**", "/Cargo.toml", "/README.md", "/CHANGELOG.md", "/LICENSE-MIT", "/LICENSE-APACHE"]
 
 [package.metadata.docs.rs]
 all-features = true
