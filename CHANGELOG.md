@@ -1,5 +1,13 @@
 # Changelog
 
+## [3.0.1] — 2026-12-04
+
+### Fixed
+
+- fix(package): ship only the library, licences and docs to crates.io
+- fix(deps): run cargo deny on every push and weekly
+
+
 ## [3.0.0] — 2026-11-25
 
 ### Other
