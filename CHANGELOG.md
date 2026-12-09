@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.0.0] — 2026-12-09
+
+### Added
+
+- feat(deps)!: move onto dravr-tronc 9.0.0 and join the tronc bump lane
+
+
 ## [3.0.1] — 2026-12-04
 
 ### Fixed
