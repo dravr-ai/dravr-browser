@@ -66,11 +66,10 @@ redundant_pub_crate = "allow"
 name = "dravr-browser"
 version = "4.0.0"
 edition = "2021"
-rust-version = "1.99"
+rust-version = "1.100"
 license = "MIT OR Apache-2.0"
 description = "Headless-Chrome automation primitives: launch, persistent profiles, stealth, CDP input, and streaming network capture"
 repository = "https://github.com/dravr-ai/dravr-browser"
-homepage = "https://github.com/dravr-ai/dravr-browser"
 documentation = "https://docs.rs/dravr-browser"
 keywords = ["headless-chrome", "browser", "automation", "cdp", "scraping"]
 categories = ["web-programming", "api-bindings"]
@@ -96,7 +95,7 @@ async-trait = "0.1"
 # The date types of the session model (`AuthSession::created_at`,
 # `expires_at`). No default features: tronc's base only, no server, no
 # notifications.
-dravr-tronc = { version = "9.4.0", default-features = false }
+dravr-tronc = { version = "9.5.0", default-features = false }
 # `bytes` stays: lib.rs re-exports `Page`, and `Page::content_bytes` is behind it.
 chromiumoxide = { version = "0.9", default-features = false, features = ["bytes"], optional = true }
 # StreamExt over the CDP handler: neither the executor nor async/await macros.
