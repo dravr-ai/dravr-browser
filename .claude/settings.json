@@ -9,6 +9,26 @@
             "command": "[ -f .build/ci/bootstrap-repo.sh ] || { [ -e .build/.git ] && git -C .build symbolic-ref -q HEAD >/dev/null 2>&1; } || git submodule update --init --recursive -q 2>/dev/null; [ -f .build/ci/bootstrap-repo.sh ] && bash .build/ci/bootstrap-repo.sh || true"
           }
         ]
+      },
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "timeout": 20,
+            "command": "[ -f .build/ci/savoir.sh ] && SAVOIR_LOCK_WAIT=10 bash .build/ci/savoir.sh sync >/dev/null 2>&1; [ -f .claude/skills/bilan/hooks/session-start-sweep.sh ] && bash .claude/skills/bilan/hooks/session-start-sweep.sh || true"
+          }
+        ]
+      },
+      {
+        "matcher": "compact",
+        "hooks": [
+          {
+            "type": "command",
+            "timeout": 20,
+            "command": "[ -f .claude/skills/bilan/hooks/post-compact-state.sh ] && bash .claude/skills/bilan/hooks/post-compact-state.sh || true"
+          }
+        ]
       }
     ]
   }

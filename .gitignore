@@ -1,2 +1,6 @@
 /target
 .envrc
+
+# The private agent knowledge (dravr-ai/dravr-savoir): a clone kept by .build/ci/savoir.sh,
+# absent for anyone without access to it.
+.savoir/
